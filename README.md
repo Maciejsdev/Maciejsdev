@@ -45,7 +45,7 @@ I build web applications with .NET and Vue, with an interest in distributed syst
 
 ## Selected projects
 
-- [AYKEN — invoice and purchase auditing](https://aykencode.pl/en/projects/aykensave) · Personal product built with .NET, Nuxt and PostgreSQL.
+- [AYKEN - invoice and purchase auditing](https://aykencode.pl/en/projects/aykensave) · Personal product built with .NET, Nuxt and PostgreSQL.
 - [HR cost budgeting and bonus system](https://aykencode.pl/en/projects/hr-online-platform) · Business application with workflows, analytics and reporting.
 - [Email sending and receiving service](https://aykencode.pl/en/projects/serwis-mailowy) · Background processing, integrations and delivery tracking.
 - [JWT authentication demo](https://github.com/Maciejsdev/jwt-zaliczenie) · .NET 10 Minimal API, EF Core, SQL Server and Nuxt 4.
