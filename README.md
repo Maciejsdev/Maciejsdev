@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./ayken-banner.png" alt="AYKENCODE — Maciej Sławek, Software Developer" width="100%" />
+  <img src="./aykencode-banner.png" alt="AYKENCODE — Maciej Sławek, Software Developer" width="100%" />
 </p>
 
 <p align="center">
