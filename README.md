@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./ayken-banner.png" alt="AYKEN — Maciej Sławek, Software Developer" width="100%" />
+  <img src="./ayken-banner.png" alt="AYKENCODE — Maciej Sławek, Software Developer" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://aykencode.pl"><img src="https://img.shields.io/badge/Portfolio-aykencode.pl-142631?style=for-the-badge&logo=firefoxbrowser&logoColor=83c5c7" alt="Portfolio" /></a>
-  <img src="https://img.shields.io/badge/Based_in-Warsaw%2C_Poland-142631?style=for-the-badge&logoColor=83c5c7" alt="Based in Warsaw, Poland" />
+  <a href="https://aykencode.pl"><img src="https://img.shields.io/badge/Portfolio-aykencode.pl-242219?style=for-the-badge&logo=firefoxbrowser&logoColor=D3A24F" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/Based_in-Warsaw%2C_Poland-242219?style=for-the-badge&logoColor=D3A24F" alt="Based in Warsaw, Poland" />
 </p>
 
 ## About me
@@ -42,6 +42,15 @@ I build web applications with .NET and Vue, with an interest in distributed syst
 | API design and integrations | Modular, maintainable systems |
 | Database design and persistence | Event-driven communication |
 | Background jobs and messaging | Reliability and security |
+
+## Selected projects
+
+- [AYKEN — invoice and purchase auditing](https://aykencode.pl/en/projects/aykensave) · Personal product built with .NET, Nuxt and PostgreSQL.
+- [HR cost budgeting and bonus system](https://aykencode.pl/en/projects/hr-online-platform) · Business application with workflows, analytics and reporting.
+- [Email sending and receiving service](https://aykencode.pl/en/projects/serwis-mailowy) · Background processing, integrations and delivery tracking.
+- [JWT authentication demo](https://github.com/Maciejsdev/jwt-zaliczenie) · .NET 10 Minimal API, EF Core, SQL Server and Nuxt 4.
+
+More case studies on [aykencode.pl](https://aykencode.pl/en#projects).
 
 ## GitHub activity
 
